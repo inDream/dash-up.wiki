@@ -4,10 +4,12 @@ file '/This/Is/An/Absolute/Path.mp4'
 file '../This/Is/An/Relative/Path.mp4'
 ```
 
+See https://github.com/inDream/dash-up/wiki/FFMPEG-command-line-for-merging-videos/_edit for the command to be used with this file
+
 ----
 
 Sample:
-
+```
 # this is a comment
 file '/Users/jim/Downloads/File1.mp4'
 file '/Users/jim/Downloads/File2.mp4'
@@ -109,3 +111,4 @@ file '/Users/jim/Downloads/File97.mp4'
 file '/Users/jim/Downloads/File98.mp4'
 file '/Users/jim/Downloads/File99.mp4'
 file '/Users/jim/Downloads/File100.mp4'
+```
